@@ -6,6 +6,7 @@ import { Device } from "../../../ui-library/design-tokens/media-queries";
 const paragraph = (theme: Theme): Interpolation => ({
   color: theme.text,
   marginBottom: grid(2),
+  textAlign: "center",
 
   ":last-of-type": {
     marginBottom: 0,
