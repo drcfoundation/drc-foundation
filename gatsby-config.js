@@ -2,7 +2,7 @@ module.exports = {
   siteMetadata: {
     siteUrl: `https://drc.foundation`,
     title: `DRC Foundation`,
-    description: `The DRC Foundation is a non-official, community-led organization dedicated to supporting the growth and development of the DRC ecosystem.`,
+    description: `The DRC Foundation is a community-led organization dedicated to supporting the growth of the DRC ecosystem.`,
     author: `@DRCToken`,
   },
   pathPrefix: "/drc-foundation", // For github page only, can remove later

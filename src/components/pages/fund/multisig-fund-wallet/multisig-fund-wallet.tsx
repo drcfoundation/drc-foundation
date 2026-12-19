@@ -13,7 +13,7 @@ import FundUseCases from "./fund-use-cases/fund-use-cases";
 import GEN01NFTGiveAway from "./gen01-give-away/gen01-give-away";
 
 const heading: Record<Language, string> = {
-  en: "Donate to the DRC Foundation Fund Wallet",
+  en: "DRC Foundation Fund Wallet",
   zh: "为DRC基金会钱包捐款赞助",
 };
 
