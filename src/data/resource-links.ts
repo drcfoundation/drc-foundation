@@ -213,7 +213,7 @@ export const marketLinks = {
 
 export const informationLink = {
   mediumFoundation: {
-    displayLabel: "DRC Foundation<br>Medium",
+    displayLabel: "Medium",
     url: "https://medium.com/@drcfoundation",
     iconBlack: MediumBlackIcon,
     iconWhite: MediumWhiteIcon,
