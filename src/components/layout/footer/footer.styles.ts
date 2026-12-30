@@ -7,52 +7,14 @@ import { Device } from "../../ui-library/design-tokens/media-queries";
 const root = (theme: Theme): Interpolation => ({
   color: Colors.White,
   backgroundColor: theme.headerFooterBackground,
-  paddingTop: grid(5),
-  paddingBottom: grid(5),
+  paddingTop: grid(3),
+  paddingBottom: grid(3),
 
   [Device.Desktop]: {
-    paddingTop: grid(4.5),
-    paddingBottom: grid(4.5),
+    paddingTop: grid(1.5),
+    paddingBottom: grid(1.5),
   },
 });
-
-const container: Interpolation = {
-  [Device.DesktopTablet]: {
-    display: "flex",
-    justifyContent: "center",
-    alignItems: "center",
-  },
-};
-
-const links: Interpolation = {
-  [Device.DesktopTablet]: {
-    width: grid(53),
-  },
-  [Device.Mobile]: {
-    width: grid(28),
-    marginLeft: "auto",
-    marginRight: "auto",
-    marginBottom: grid(3),
-  },
-};
-
-const link: Interpolation = {
-  display: "flex",
-  justifyContent: "center",
-  alignItems: "center",
-  height: grid(4),
-
-  [Device.Mobile]: {
-    marginBottom: grid(3),
-  },
-};
-
-const copyRight: Interpolation = {
-  fontSize: 14,
-  [Device.Mobile]: {
-    textAlign: "center",
-  },
-};
 
 const darkModeToggle: Interpolation = {
   position: "absolute",
@@ -66,10 +28,6 @@ const darkModeToggle: Interpolation = {
 
 const styles = {
   root,
-  container,
-  links,
-  link,
-  copyRight,
   darkModeToggle,
 };
 
