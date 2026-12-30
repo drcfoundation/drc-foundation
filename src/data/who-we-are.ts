@@ -7,7 +7,7 @@ interface WhoWeAre {
 
 export const WHO_WE_ARE: Record<Language, WhoWeAre> = {
   en: {
-    title: "Who we are",
+    title: "Our Mission",
     contents: [
       `The DRC Foundation is a community-led organization dedicated to supporting the growth of the DRC ecosystem. Its role is not to control or manage the DRC network, which is fully decentralized. Instead, its mission is to advocate for the DRC ecosystem and facilitate its adoption and success.`,
     ],

@@ -6,7 +6,6 @@ import PageHeading from "../../modules/page-heading/page-heading";
 import TopLogo from "../../modules/top-logo/top-logo";
 import { Language } from "../../../../types/language";
 // import MarketChart from "./market-chart/market-chart";
-import RelatedLinks from "./related-links/related-links";
 import WhoWeAre from "./who-we-are/who-we-are";
 // import HowToBuyVideo from "./how-to-buy-video/how-to-buy-video";
 // import Exchanges from "./exchanges/exchanges";
@@ -26,17 +25,20 @@ const Home: React.FC<HomeProps> = ({ lang = "en" }) => {
 
       <TopLogo />
 
-      <MarginBox margin={{ bottom: grid(8) }}>
+      <div
+        css={{
+          display: "flex",
+          flexDirection: "column",
+          justifyContent: "center",
+          minHeight: "50vh",
+        }}
+      >
         <WhoWeAre lang={lang} />
-      </MarginBox>
+      </div>
 
       {/* <MarginBox margin={{ bottom: grid(8) }}>
         <MarketChart lang={lang} />
       </MarginBox> */}
-
-      <MarginBox margin={{ bottom: grid(5) }}>
-        <RelatedLinks lang={lang} />
-      </MarginBox>
 
       {/* {lang === "en" && (
         <MarginBox
