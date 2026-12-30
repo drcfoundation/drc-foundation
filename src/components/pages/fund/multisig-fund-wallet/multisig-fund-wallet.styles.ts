@@ -19,23 +19,9 @@ const address = (theme: Theme): Interpolation => ({
   marginBottom: grid(3),
 });
 
-const buttonContainer: Interpolation = {
-  display: "flex",
-  justifyContent: "center",
-};
-
-const button: Interpolation = {
-  width: "100%",
-  [Device.DesktopTablet]: {
-    maxWidth: grid(33.5),
-  },
-};
-
 const styles = {
   root,
   address,
-  buttonContainer,
-  button,
 };
 
 export default styles;
